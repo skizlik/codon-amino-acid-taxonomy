@@ -1,4 +1,4 @@
-# Codon usage predicts genome compartment almost perfectly, and CUTG division well, until whole genera are held out
+# Classifyig Taxonomic Group from Codon and Amino Acid Frequencies
 
 [![ci](https://github.com/skizlik/codon-amino-acid-taxonomy/actions/workflows/ci.yml/badge.svg)](https://github.com/skizlik/codon-amino-acid-taxonomy/actions/workflows/ci.yml)
 

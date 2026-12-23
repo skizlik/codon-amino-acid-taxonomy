@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or its results, please cite it as below."
-title: "Codon usage taxonomy: grouped cross-validation and a leakage analysis on the UCI Codon Usage data"
+title: "Classifyig Taxonomic Group from Codon and Amino Acid Frequencies"
 authors:
   - family-names: Kizlik
     given-names: Stephen
